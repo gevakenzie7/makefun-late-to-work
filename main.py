@@ -10,6 +10,7 @@ assert "\n" not in ENTRY and ENTRY.strip() == ENTRY
 assert ENTRY.startswith("Sorry I'm late"), "literal excuse voice stays first"
 assert ENTRY.endswith("name badges."), "sting stays last"
 assert "2023 office" in ENTRY and "8:12" in ENTRY, "causal numbers stay"
+assert ENTRY.count("Dave") == 1 and "two name badges" in ENTRY, "one victim, physical sting"
 
 
 def main() -> None:
